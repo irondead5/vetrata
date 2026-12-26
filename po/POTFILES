@@ -1,0 +1,7 @@
+data/io.github.irondead5.Vetrata.desktop.in
+data/io.github.irondead5.Vetrata.metainfo.xml.in
+src/area.rs
+src/image.rs
+src/tile.rs
+src/video.rs
+src/window.rs

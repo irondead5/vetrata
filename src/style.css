@@ -1,0 +1,104 @@
+window.vetrata {
+  background: #111114;
+  color: white;
+}
+
+window.vetrata headerbar {
+  background: transparent;
+  box-shadow: none;
+}
+
+.tools {
+  padding: 2px;
+  border-radius: 12px;
+  background: rgb(255 255 255 / 6%);
+}
+
+.tools button {
+  min-height: 28px;
+  min-width: 32px;
+  padding: 0;
+  border-radius: 10px;
+}
+
+tile {
+  background: #1b1b20;
+  color: white;
+  border-radius: 12px;
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition: outline-color 150ms ease, opacity 150ms ease;
+}
+
+tile.focused {
+  outline-color: var(--accent-bg-color);
+}
+
+tile.moving {
+  opacity: 0.4;
+}
+
+.tile-top {
+  padding: 10px 10px 26px 14px;
+  background: linear-gradient(to bottom, rgb(0 0 0 / 75%), transparent);
+}
+
+.tile-bottom {
+  padding: 26px 10px 8px 10px;
+  background: linear-gradient(to top, rgb(0 0 0 / 80%), transparent);
+}
+
+.tile-title {
+  font-weight: bold;
+}
+
+.tile-details {
+  font-size: 0.82em;
+  opacity: 0.7;
+}
+
+.tile-top button,
+.tile-bottom button {
+  min-width: 32px;
+  min-height: 32px;
+  padding: 0;
+  color: white;
+}
+
+.tile-top button {
+  background: rgb(0 0 0 / 35%);
+}
+
+.tile-top button:hover,
+.tile-bottom button:hover {
+  background: rgb(255 255 255 / 20%);
+}
+
+.tile-bottom scale {
+  padding: 6px;
+}
+
+.tile-bottom scale trough {
+  background: rgb(255 255 255 / 25%);
+}
+
+.tile-paused {
+  padding: 16px;
+  border-radius: 999px;
+  background: rgb(0 0 0 / 55%);
+}
+
+.drop-preview {
+  border: 2px solid var(--accent-bg-color);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--accent-bg-color) 40%, transparent);
+  color: white;
+  font-weight: bold;
+  text-shadow: 0 1px 4px black;
+}
+
+.tip {
+  padding: 16px;
+  border-radius: 14px;
+  background: rgb(255 255 255 / 5%);
+}

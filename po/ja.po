@@ -1,0 +1,377 @@
+# Japanese translation for Vetrata.
+# Copyright (C) 2026 irondead5
+# This file is distributed under the same license as the vetrata package.
+msgid ""
+msgstr ""
+"Project-Id-Version: vetrata\n"
+"Report-Msgid-Bugs-To: https://github.com/irondead5/vetrata/issues\n"
+"POT-Creation-Date: 2026-12-26 03:54-0600\n"
+"PO-Revision-Date: 2026-12-26 12:00+0000\n"
+"Last-Translator: irondead5\n"
+"Language-Team: Japanese\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: data/io.github.irondead5.Vetrata.desktop.in:3
+msgid "Vetrata"
+msgstr "Vetrata"
+
+#: data/io.github.irondead5.Vetrata.desktop.in:4
+msgid "Picture and Video Viewer"
+msgstr "画像・動画ビューアー"
+
+#: data/io.github.irondead5.Vetrata.desktop.in:5
+#: data/io.github.irondead5.Vetrata.metainfo.xml.in:7
+msgid "See photos and videos all at once"
+msgstr "写真と動画をまとめて一度に表示"
+
+#: data/io.github.irondead5.Vetrata.desktop.in:11
+msgid "image;photo;picture;video;player;mosaic;tiling;grid;"
+msgstr "画像;写真;動画;ビデオ;ビューアー;プレーヤー;モザイク;タイル;グリッド;"
+
+#: data/io.github.irondead5.Vetrata.metainfo.xml.in:12
+msgid ""
+"Vetrata opens many pictures and videos side by side in a single window. Like "
+"the panes of a stained-glass window, every file gets its own tile, and all "
+"of them play at the same time."
+msgstr ""
+"Vetrata は、たくさんの画像と動画を一つのウィンドウに並べて開きます。ステンド"
+"グラスの一枚一枚のガラスのように、ファイルごとにタイルが割り当てられ、すべて"
+"が同時に再生されます。"
+
+#: data/io.github.irondead5.Vetrata.metainfo.xml.in:13
+msgid ""
+"Compare shots, watch several clips together or simply enjoy a whole folder "
+"at a glance:"
+msgstr ""
+"写真を見比べたり、複数の動画を一緒に見たり、フォルダー全体を一目で楽しんだり"
+"できます:"
+
+#: data/io.github.irondead5.Vetrata.metainfo.xml.in:15
+msgid ""
+"Tiles arrange themselves, and you can drag them to fill a full row, a full "
+"column or as many columns as you like"
+msgstr ""
+"タイルは自動で並び、ドラッグすれば行全体、列全体、または好きな数の列に広げら"
+"れます"
+
+#: data/io.github.irondead5.Vetrata.metainfo.xml.in:16
+msgid "Every video has its own volume, mute button and seek bar"
+msgstr "動画ごとに音量、ミュートボタン、シークバーがあります"
+
+#: data/io.github.irondead5.Vetrata.metainfo.xml.in:17
+msgid ""
+"Opens HEIC, AVIF, JPEG XL, RAW, PSD and SVG pictures, and MP4, MKV, WebM, "
+"MOV and AVI videos, among many others"
+msgstr ""
+"HEIC、AVIF、JPEG XL、RAW、PSD、SVG の画像や、MP4、MKV、WebM、MOV、AVI の動画"
+"など、多くの形式に対応"
+
+#: data/io.github.irondead5.Vetrata.metainfo.xml.in:18
+msgid "Zoom, rotate and crop each tile, or enlarge one with a double click"
+msgstr ""
+"タイルごとに拡大、回転、切り抜きができ、ダブルクリックで一つを大きく表示"
+
+#: data/io.github.irondead5.Vetrata.metainfo.xml.in:19
+msgid "Everything can be done from the keyboard"
+msgstr "すべての操作をキーボードで行えます"
+
+#: data/io.github.irondead5.Vetrata.metainfo.xml.in:28
+msgid "Photos and videos together in one window"
+msgstr "写真と動画を一つのウィンドウに"
+
+#: data/io.github.irondead5.Vetrata.metainfo.xml.in:32
+msgid "Drag a tile to choose how many columns it takes"
+msgstr "タイルをドラッグして、何列分使うかを選択"
+
+#: data/io.github.irondead5.Vetrata.metainfo.xml.in:36
+msgid "Each video has its own controls"
+msgstr "動画ごとに操作ボタンを用意"
+
+#: data/io.github.irondead5.Vetrata.metainfo.xml.in:40
+msgid "Drop your files to get started"
+msgstr "ファイルをドロップして開始"
+
+#: data/io.github.irondead5.Vetrata.metainfo.xml.in:63
+msgid "First release."
+msgstr "最初のリリースです。"
+
+#: src/area.rs:437
+msgid "Full row"
+msgstr "行全体"
+
+#: src/area.rs:438
+msgid "Full column"
+msgstr "列全体"
+
+#: src/area.rs:452
+msgid "Swap"
+msgstr "入れ替え"
+
+#: src/area.rs:458
+#, rust-format
+msgid "{n} column"
+msgid_plural "{n} columns"
+msgstr[0] "{n} 列"
+
+#: src/area.rs:459
+#, rust-format
+msgid "{n} row"
+msgid_plural "{n} rows"
+msgstr[0] "{n} 行"
+
+#: src/area.rs:463
+#, rust-format
+msgid "Wheel or 1–9: up to {n}"
+msgstr "ホイールまたは 1–9: 最大 {n}"
+
+#: src/image.rs:62
+msgid "No decoder recognizes this image"
+msgstr "この画像を認識できるデコーダーがありません"
+
+#: src/tile.rs:152 src/window.rs:32
+msgid "Close tile"
+msgstr "タイルを閉じる"
+
+#: src/tile.rs:157 src/window.rs:29 src/window.rs:248
+msgid "Show only the focused tile"
+msgstr "選択中のタイルだけを表示"
+
+#: src/tile.rs:180 src/window.rs:58
+msgid "Play / pause"
+msgstr "再生 / 一時停止"
+
+#: src/tile.rs:182 src/window.rs:61
+msgid "Mute / unmute"
+msgstr "ミュート / 解除"
+
+#: src/tile.rs:186
+msgid "Back 5 s"
+msgstr "5 秒戻る"
+
+#: src/tile.rs:191
+msgid "Forward 5 s"
+msgstr "5 秒進む"
+
+#: src/tile.rs:211
+msgid "Volume"
+msgstr "音量"
+
+#: src/tile.rs:409
+#, rust-format
+msgid "Could not open “{name}”"
+msgstr "「{name}」を開けませんでした"
+
+#: src/tile.rs:594
+msgid "Internal error"
+msgstr "内部エラー"
+
+#: src/video.rs:62
+#, rust-format
+msgid "GStreamer element “{name}” is missing"
+msgstr "GStreamer エレメント「{name}」がありません"
+
+#: src/window.rs:22
+msgid "Tiles"
+msgstr "タイル"
+
+#: src/window.rs:24
+msgid "Focus neighboring tile"
+msgstr "隣のタイルを選択"
+
+#: src/window.rs:25
+msgid "Focus (Vim style)"
+msgstr "選択 (Vim 風)"
+
+#: src/window.rs:26
+msgid "Focus next / previous"
+msgstr "次 / 前を選択"
+
+#: src/window.rs:27
+msgid "Swap with neighbor"
+msgstr "隣と入れ替え"
+
+#: src/window.rs:28
+msgid "Resize"
+msgstr "サイズ変更"
+
+#: src/window.rs:30
+msgid "Rotate split"
+msgstr "分割の向きを変更"
+
+#: src/window.rs:31 src/window.rs:243
+msgid "Equalize sizes"
+msgstr "サイズを均等にする"
+
+#: src/window.rs:36
+msgid "While dragging a tile"
+msgstr "タイルのドラッグ中"
+
+#: src/window.rs:38
+msgid "Span that many columns or rows"
+msgstr "その数の列または行に広げる"
+
+#: src/window.rs:40
+msgid "Span one more / one less (or use the wheel)"
+msgstr "一つ増やす / 減らす (ホイールも可)"
+
+#: src/window.rs:43
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: src/window.rs:47
+msgid "Image"
+msgstr "画像"
+
+#: src/window.rs:49
+msgid "Next / previous file in the folder"
+msgstr "フォルダー内の次 / 前のファイル"
+
+#: src/window.rs:50
+msgid "Zoom in / zoom out / fit"
+msgstr "拡大 / 縮小 / 合わせる"
+
+#: src/window.rs:51
+msgid "Fill the tile, cropping"
+msgstr "切り抜いてタイルいっぱいに表示"
+
+#: src/window.rs:52
+msgid "Rotate 90°"
+msgstr "90° 回転"
+
+#: src/window.rs:56
+msgid "Video"
+msgstr "動画"
+
+#: src/window.rs:59 src/window.rs:233
+msgid "Play / pause all"
+msgstr "すべて再生 / 一時停止"
+
+#: src/window.rs:60
+msgid "Back / forward 5 s"
+msgstr "5 秒戻る / 進む"
+
+#: src/window.rs:62 src/window.rs:207
+msgid "Hear only the focused tile"
+msgstr "選択中のタイルだけを聞く"
+
+#: src/window.rs:63 src/window.rs:238
+msgid "Mute / unmute all"
+msgstr "すべてミュート / 解除"
+
+#: src/window.rs:67
+msgid "General"
+msgstr "全般"
+
+#: src/window.rs:69 src/window.rs:117 src/window.rs:191 src/window.rs:201
+#: src/window.rs:431
+msgid "Open files"
+msgstr "ファイルを開く"
+
+#: src/window.rs:70 src/window.rs:118 src/window.rs:192 src/window.rs:426
+msgid "Open folder"
+msgstr "フォルダーを開く"
+
+#: src/window.rs:71 src/window.rs:213
+msgid "Fullscreen"
+msgstr "全画面表示"
+
+#: src/window.rs:72
+msgid "Leave fullscreen or single-tile view"
+msgstr "全画面表示または単独表示を終了"
+
+#: src/window.rs:73
+msgid "Quit"
+msgstr "終了"
+
+#: src/window.rs:80
+#, rust-format
+msgid "Could not read “{name}”: {error}"
+msgstr "「{name}」を読み込めませんでした: {error}"
+
+#: src/window.rs:88
+#, rust-format
+msgid "{position} of {total}"
+msgstr "{position} / {total}"
+
+#: src/window.rs:95
+msgid "single tile"
+msgstr "単独表示"
+
+#: src/window.rs:109
+msgid "See it all at once"
+msgstr "すべてを一度に見る"
+
+#: src/window.rs:111
+msgid "Drop your pictures, videos or folders here"
+msgstr "画像、動画、フォルダーをここにドロップ"
+
+#: src/window.rs:133
+msgid "Arrange"
+msgstr "並べる"
+
+#: src/window.rs:134
+msgid "Drag a tile to the edge of another one, or of the window"
+msgstr "タイルを別のタイルやウィンドウの端へドラッグ"
+
+#: src/window.rs:138
+msgid "Enlarge"
+msgstr "拡大"
+
+#: src/window.rs:139
+msgid "Double-click to see just one; the wheel zooms"
+msgstr "ダブルクリックで一つだけ表示、ホイールでズーム"
+
+#: src/window.rs:143
+msgid "Listen"
+msgstr "聞く"
+
+#: src/window.rs:144
+msgid "Every video has its own volume and mute button"
+msgstr "動画ごとに音量とミュートボタンがあります"
+
+#: src/window.rs:195
+msgid "Add"
+msgstr "追加"
+
+#: src/window.rs:210
+msgid "Close all tiles"
+msgstr "すべてのタイルを閉じる"
+
+#: src/window.rs:214
+msgid "Keyboard shortcuts"
+msgstr "キーボードショートカット"
+
+#: src/window.rs:215
+msgid "About Vetrata"
+msgstr "Vetrata について"
+
+#: src/window.rs:221
+msgid "Menu"
+msgstr "メニュー"
+
+#: src/window.rs:390
+#, rust-format
+msgid "“{name}” has no pictures or videos"
+msgstr "「{name}」には画像も動画もありません"
+
+#: src/window.rs:398
+#, rust-format
+msgid "Showing {shown} of {total}. Press N and P to see the rest"
+msgstr "{total} 件中 {shown} 件を表示中。N と P で残りを表示できます"
+
+#: src/window.rs:433
+msgid "Pictures, videos and audio"
+msgstr "画像、動画、音声"
+
+#: src/window.rs:438
+msgid "All files"
+msgstr "すべてのファイル"
+
+#: src/window.rs:448
+#, rust-format
+msgid "Could not open the file chooser: {error}"
+msgstr "ファイル選択画面を開けませんでした: {error}"

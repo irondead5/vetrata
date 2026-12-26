@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Vetrata
+GenericName=Picture and Video Viewer
+Comment=See photos and videos all at once
+Exec=vetrata %U
+Icon=io.github.irondead5.Vetrata
+Terminal=false
+StartupNotify=true
+Categories=GTK;Graphics;Viewer;
+Keywords=image;photo;picture;video;player;mosaic;tiling;grid;
+MimeType=inode/directory;image/png;image/jpeg;image/gif;image/webp;image/avif;image/heif;image/heic;image/jxl;image/tiff;image/bmp;image/svg+xml;image/svg+xml-compressed;image/x-icon;image/vnd.microsoft.icon;image/vnd.adobe.photoshop;image/x-tga;image/x-exr;image/x-dds;image/jp2;image/x-pcx;image/x-xcf;image/x-portable-pixmap;image/qoi;image/x-adobe-dng;image/x-canon-cr2;image/x-canon-cr3;image/x-nikon-nef;image/x-sony-arw;image/x-panasonic-rw2;image/x-olympus-orf;image/x-fuji-raf;video/mp4;video/x-matroska;video/webm;video/quicktime;video/x-msvideo;video/vnd.avi;video/x-ms-wmv;video/x-flv;video/mpeg;video/mp2t;video/ogg;video/3gpp;video/3gpp2;video/x-m4v;video/x-ogm+ogg;video/dv;video/vnd.rn-realvideo;application/vnd.rn-realmedia;application/mxf;application/x-matroska;

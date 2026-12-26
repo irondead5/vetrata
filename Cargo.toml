@@ -1,0 +1,20 @@
+[package]
+name = "vetrata"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.93"
+description = "See photos and videos all at once, in a tiled mosaic"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/irondead5/vetrata"
+keywords = ["gtk", "gnome", "image-viewer", "video", "tiling"]
+
+[dependencies]
+adw = { package = "libadwaita", version = "0.9", features = ["v1_8"] }
+gettext-rs = { version = "0.7", features = ["gettext-system"] }
+glycin = { version = "4", features = ["gdk4", "glycin-external"] }
+gst = { package = "gstreamer", version = "0.25" }
+gtk = { package = "gtk4", version = "0.11", features = ["v4_16"] }
+
+[profile.release]
+lto = "thin"
+strip = true

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.irondead5.Vetrata</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name translate="no">Vetrata</name>
+  <summary>See photos and videos all at once</summary>
+  <developer id="io.github.irondead5">
+    <name translate="no">irondead5</name>
+  </developer>
+  <description>
+    <p>Vetrata opens many pictures and videos side by side in a single window. Like the panes of a stained-glass window, every file gets its own tile, and all of them play at the same time.</p>
+    <p>Compare shots, watch several clips together or simply enjoy a whole folder at a glance:</p>
+    <ul>
+      <li>Tiles arrange themselves, and you can drag them to fill a full row, a full column or as many columns as you like</li>
+      <li>Every video has its own volume, mute button and seek bar</li>
+      <li>Opens HEIC, AVIF, JPEG XL, RAW, PSD and SVG pictures, and MP4, MKV, WebM, MOV and AVI videos, among many others</li>
+      <li>Zoom, rotate and crop each tile, or enlarge one with a double click</li>
+      <li>Everything can be done from the keyboard</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">io.github.irondead5.Vetrata.desktop</launchable>
+  <provides>
+    <binary>vetrata</binary>
+  </provides>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Photos and videos together in one window</caption>
+      <image type="source">https://raw.githubusercontent.com/irondead5/vetrata/main/data/screenshots/mosaic.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Drag a tile to choose how many columns it takes</caption>
+      <image type="source">https://raw.githubusercontent.com/irondead5/vetrata/main/data/screenshots/arrange.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Each video has its own controls</caption>
+      <image type="source">https://raw.githubusercontent.com/irondead5/vetrata/main/data/screenshots/controls.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Drop your files to get started</caption>
+      <image type="source">https://raw.githubusercontent.com/irondead5/vetrata/main/data/screenshots/welcome.png</image>
+    </screenshot>
+  </screenshots>
+  <url type="homepage">https://github.com/irondead5/vetrata</url>
+  <url type="bugtracker">https://github.com/irondead5/vetrata/issues</url>
+  <url type="vcs-browser">https://github.com/irondead5/vetrata</url>
+  <translation type="gettext">vetrata</translation>
+  <branding>
+    <color type="primary" scheme_preference="light">#c9b8f0</color>
+    <color type="primary" scheme_preference="dark">#3b2a6b</color>
+  </branding>
+  <content_rating type="oars-1.1"/>
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <releases>
+    <release version="0.1.0" date="2026-12-26">
+      <description>
+        <p>First release.</p>
+      </description>
+    </release>
+  </releases>
+</component>

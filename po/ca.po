@@ -1,0 +1,379 @@
+# Catalan translation for Vetrata.
+# Copyright (C) 2026 irondead5
+# This file is distributed under the same license as the vetrata package.
+msgid ""
+msgstr ""
+"Project-Id-Version: vetrata\n"
+"Report-Msgid-Bugs-To: https://github.com/irondead5/vetrata/issues\n"
+"POT-Creation-Date: 2026-12-26 03:54-0600\n"
+"PO-Revision-Date: 2026-12-26 12:00+0000\n"
+"Last-Translator: irondead5\n"
+"Language-Team: Catalan\n"
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/io.github.irondead5.Vetrata.desktop.in:3
+msgid "Vetrata"
+msgstr "Vetrata"
+
+#: data/io.github.irondead5.Vetrata.desktop.in:4
+msgid "Picture and Video Viewer"
+msgstr "Visor d'imatges i vídeos"
+
+#: data/io.github.irondead5.Vetrata.desktop.in:5
+#: data/io.github.irondead5.Vetrata.metainfo.xml.in:7
+msgid "See photos and videos all at once"
+msgstr "Totes les fotos i vídeos alhora"
+
+#: data/io.github.irondead5.Vetrata.desktop.in:11
+msgid "image;photo;picture;video;player;mosaic;tiling;grid;"
+msgstr "imatge;foto;vídeo;visor;reproductor;mosaic;graella;"
+
+#: data/io.github.irondead5.Vetrata.metainfo.xml.in:12
+msgid ""
+"Vetrata opens many pictures and videos side by side in a single window. Like "
+"the panes of a stained-glass window, every file gets its own tile, and all "
+"of them play at the same time."
+msgstr ""
+"El Vetrata obre moltes imatges i vídeos de costat en una sola finestra. Com "
+"els vidres d'un vitrall, cada fitxer té la seva pròpia cel·la, i tots es "
+"reprodueixen al mateix temps."
+
+#: data/io.github.irondead5.Vetrata.metainfo.xml.in:13
+msgid ""
+"Compare shots, watch several clips together or simply enjoy a whole folder "
+"at a glance:"
+msgstr ""
+"Compara preses, mira diversos clips junts o gaudeix d'una carpeta sencera "
+"d'un cop d'ull:"
+
+#: data/io.github.irondead5.Vetrata.metainfo.xml.in:15
+msgid ""
+"Tiles arrange themselves, and you can drag them to fill a full row, a full "
+"column or as many columns as you like"
+msgstr ""
+"Les cel·les es col·loquen soles, i les pots arrossegar perquè ocupin una "
+"fila, una columna o tantes columnes com vulguis"
+
+#: data/io.github.irondead5.Vetrata.metainfo.xml.in:16
+msgid "Every video has its own volume, mute button and seek bar"
+msgstr "Cada vídeo té el seu propi volum, silenci i barra de progrés"
+
+#: data/io.github.irondead5.Vetrata.metainfo.xml.in:17
+msgid ""
+"Opens HEIC, AVIF, JPEG XL, RAW, PSD and SVG pictures, and MP4, MKV, WebM, "
+"MOV and AVI videos, among many others"
+msgstr ""
+"Obre imatges HEIC, AVIF, JPEG XL, RAW, PSD i SVG, i vídeos MP4, MKV, WebM, "
+"MOV i AVI, entre molts altres"
+
+#: data/io.github.irondead5.Vetrata.metainfo.xml.in:18
+msgid "Zoom, rotate and crop each tile, or enlarge one with a double click"
+msgstr ""
+"Amplia, gira i retalla cada cel·la, o engrandeix-ne una amb un doble clic"
+
+#: data/io.github.irondead5.Vetrata.metainfo.xml.in:19
+msgid "Everything can be done from the keyboard"
+msgstr "Tot es pot fer amb el teclat"
+
+#: data/io.github.irondead5.Vetrata.metainfo.xml.in:28
+msgid "Photos and videos together in one window"
+msgstr "Fotos i vídeos junts en una finestra"
+
+#: data/io.github.irondead5.Vetrata.metainfo.xml.in:32
+msgid "Drag a tile to choose how many columns it takes"
+msgstr "Arrossega una cel·la per triar quantes columnes ocupa"
+
+#: data/io.github.irondead5.Vetrata.metainfo.xml.in:36
+msgid "Each video has its own controls"
+msgstr "Cada vídeo té els seus propis controls"
+
+#: data/io.github.irondead5.Vetrata.metainfo.xml.in:40
+msgid "Drop your files to get started"
+msgstr "Deixa anar els teus fitxers per començar"
+
+#: data/io.github.irondead5.Vetrata.metainfo.xml.in:63
+msgid "First release."
+msgstr "Primera versió."
+
+#: src/area.rs:437
+msgid "Full row"
+msgstr "Fila completa"
+
+#: src/area.rs:438
+msgid "Full column"
+msgstr "Columna completa"
+
+#: src/area.rs:452
+msgid "Swap"
+msgstr "Intercanvia"
+
+#: src/area.rs:458
+#, rust-format
+msgid "{n} column"
+msgid_plural "{n} columns"
+msgstr[0] "{n} columna"
+msgstr[1] "{n} columnes"
+
+#: src/area.rs:459
+#, rust-format
+msgid "{n} row"
+msgid_plural "{n} rows"
+msgstr[0] "{n} fila"
+msgstr[1] "{n} files"
+
+#: src/area.rs:463
+#, rust-format
+msgid "Wheel or 1–9: up to {n}"
+msgstr "Roda o 1-9: fins a {n}"
+
+#: src/image.rs:62
+msgid "No decoder recognizes this image"
+msgstr "Cap descodificador reconeix aquesta imatge"
+
+#: src/tile.rs:152 src/window.rs:32
+msgid "Close tile"
+msgstr "Tanca la cel·la"
+
+#: src/tile.rs:157 src/window.rs:29 src/window.rs:248
+msgid "Show only the focused tile"
+msgstr "Mostra només la cel·la enfocada"
+
+#: src/tile.rs:180 src/window.rs:58
+msgid "Play / pause"
+msgstr "Reprodueix / pausa"
+
+#: src/tile.rs:182 src/window.rs:61
+msgid "Mute / unmute"
+msgstr "Silencia / activa el so"
+
+#: src/tile.rs:186
+msgid "Back 5 s"
+msgstr "Retrocedeix 5 s"
+
+#: src/tile.rs:191
+msgid "Forward 5 s"
+msgstr "Avança 5 s"
+
+#: src/tile.rs:211
+msgid "Volume"
+msgstr "Volum"
+
+#: src/tile.rs:409
+#, rust-format
+msgid "Could not open “{name}”"
+msgstr "No s'ha pogut obrir «{name}»"
+
+#: src/tile.rs:594
+msgid "Internal error"
+msgstr "Error intern"
+
+#: src/video.rs:62
+#, rust-format
+msgid "GStreamer element “{name}” is missing"
+msgstr "Falta l'element «{name}» del GStreamer"
+
+#: src/window.rs:22
+msgid "Tiles"
+msgstr "Cel·les"
+
+#: src/window.rs:24
+msgid "Focus neighboring tile"
+msgstr "Enfoca la cel·la veïna"
+
+#: src/window.rs:25
+msgid "Focus (Vim style)"
+msgstr "Enfoca (estil Vim)"
+
+#: src/window.rs:26
+msgid "Focus next / previous"
+msgstr "Enfoca la següent / anterior"
+
+#: src/window.rs:27
+msgid "Swap with neighbor"
+msgstr "Intercanvia amb la veïna"
+
+#: src/window.rs:28
+msgid "Resize"
+msgstr "Canvia la mida"
+
+#: src/window.rs:30
+msgid "Rotate split"
+msgstr "Gira la divisió"
+
+#: src/window.rs:31 src/window.rs:243
+msgid "Equalize sizes"
+msgstr "Iguala les mides"
+
+#: src/window.rs:36
+msgid "While dragging a tile"
+msgstr "En arrossegar una cel·la"
+
+#: src/window.rs:38
+msgid "Span that many columns or rows"
+msgstr "Abasta aquest nombre de columnes o files"
+
+#: src/window.rs:40
+msgid "Span one more / one less (or use the wheel)"
+msgstr "Abasta'n una més / una menys (o fes servir la roda)"
+
+#: src/window.rs:43
+msgid "Cancel"
+msgstr "Cancel·la"
+
+#: src/window.rs:47
+msgid "Image"
+msgstr "Imatge"
+
+#: src/window.rs:49
+msgid "Next / previous file in the folder"
+msgstr "Fitxer següent / anterior de la carpeta"
+
+#: src/window.rs:50
+msgid "Zoom in / zoom out / fit"
+msgstr "Amplia / redueix / ajusta"
+
+#: src/window.rs:51
+msgid "Fill the tile, cropping"
+msgstr "Omple la cel·la retallant"
+
+#: src/window.rs:52
+msgid "Rotate 90°"
+msgstr "Gira 90°"
+
+#: src/window.rs:56
+msgid "Video"
+msgstr "Vídeo"
+
+#: src/window.rs:59 src/window.rs:233
+msgid "Play / pause all"
+msgstr "Reprodueix / pausa-ho tot"
+
+#: src/window.rs:60
+msgid "Back / forward 5 s"
+msgstr "Retrocedeix / avança 5 s"
+
+#: src/window.rs:62 src/window.rs:207
+msgid "Hear only the focused tile"
+msgstr "Escolta només la cel·la enfocada"
+
+#: src/window.rs:63 src/window.rs:238
+msgid "Mute / unmute all"
+msgstr "Silencia / activa-ho tot"
+
+#: src/window.rs:67
+msgid "General"
+msgstr "General"
+
+#: src/window.rs:69 src/window.rs:117 src/window.rs:191 src/window.rs:201
+#: src/window.rs:431
+msgid "Open files"
+msgstr "Obre fitxers"
+
+#: src/window.rs:70 src/window.rs:118 src/window.rs:192 src/window.rs:426
+msgid "Open folder"
+msgstr "Obre una carpeta"
+
+#: src/window.rs:71 src/window.rs:213
+msgid "Fullscreen"
+msgstr "Pantalla completa"
+
+#: src/window.rs:72
+msgid "Leave fullscreen or single-tile view"
+msgstr "Surt de la pantalla completa o de la vista d'una cel·la"
+
+#: src/window.rs:73
+msgid "Quit"
+msgstr "Surt"
+
+#: src/window.rs:80
+#, rust-format
+msgid "Could not read “{name}”: {error}"
+msgstr "No s'ha pogut llegir «{name}»: {error}"
+
+#: src/window.rs:88
+#, rust-format
+msgid "{position} of {total}"
+msgstr "{position} de {total}"
+
+#: src/window.rs:95
+msgid "single tile"
+msgstr "una sola cel·la"
+
+#: src/window.rs:109
+msgid "See it all at once"
+msgstr "Mira-ho tot alhora"
+
+#: src/window.rs:111
+msgid "Drop your pictures, videos or folders here"
+msgstr "Arrossega aquí les teves imatges, vídeos o carpetes"
+
+#: src/window.rs:133
+msgid "Arrange"
+msgstr "Organitza"
+
+#: src/window.rs:134
+msgid "Drag a tile to the edge of another one, or of the window"
+msgstr "Arrossega una cel·la a la vora d'una altra, o a la de la finestra"
+
+#: src/window.rs:138
+msgid "Enlarge"
+msgstr "Amplia"
+
+#: src/window.rs:139
+msgid "Double-click to see just one; the wheel zooms"
+msgstr "Doble clic per veure'n només una; la roda fa zoom"
+
+#: src/window.rs:143
+msgid "Listen"
+msgstr "Escolta"
+
+#: src/window.rs:144
+msgid "Every video has its own volume and mute button"
+msgstr "Cada vídeo té el seu propi volum i silenci"
+
+#: src/window.rs:195
+msgid "Add"
+msgstr "Afegeix"
+
+#: src/window.rs:210
+msgid "Close all tiles"
+msgstr "Tanca totes les cel·les"
+
+#: src/window.rs:214
+msgid "Keyboard shortcuts"
+msgstr "Dreceres de teclat"
+
+#: src/window.rs:215
+msgid "About Vetrata"
+msgstr "Quant al Vetrata"
+
+#: src/window.rs:221
+msgid "Menu"
+msgstr "Menú"
+
+#: src/window.rs:390
+#, rust-format
+msgid "“{name}” has no pictures or videos"
+msgstr "«{name}» no té imatges ni vídeos"
+
+#: src/window.rs:398
+#, rust-format
+msgid "Showing {shown} of {total}. Press N and P to see the rest"
+msgstr "Es mostren {shown} de {total}. Prem N i P per veure la resta"
+
+#: src/window.rs:433
+msgid "Pictures, videos and audio"
+msgstr "Imatges, vídeos i àudio"
+
+#: src/window.rs:438
+msgid "All files"
+msgstr "Tots els fitxers"
+
+#: src/window.rs:448
+#, rust-format
+msgid "Could not open the file chooser: {error}"
+msgstr "No s'ha pogut obrir el selector de fitxers: {error}"
