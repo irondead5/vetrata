@@ -65,6 +65,15 @@ pub async fn load(
     })
 }
 
+/// Vacío si glycin no conoce el formato: su mensaje vuelca toda la configuración.
+fn describe(error: glycin::Error) -> String {
+    if error.unsupported_format().is_some() {
+        String::new()
+    } else {
+        error.to_string()
+    }
+}
+
 async fn load_glycin(
     file: &gio::File,
     content_type: &str,
@@ -73,7 +82,7 @@ async fn load_glycin(
     let mut image = glycin::Loader::new(file.clone())
         .load()
         .await
-        .map_err(|e| e.to_string())?;
+        .map_err(describe)?;
 
     let mut request = glycin::FrameRequest::new();
     if content_type.starts_with("image/svg") {
@@ -84,10 +93,7 @@ async fn load_glycin(
             request = request.scale((w * scale).round() as u32, (h * scale).round() as u32);
         }
     }
-    let mut frame = image
-        .specific_frame(request)
-        .await
-        .map_err(|e| e.to_string())?;
+    let mut frame = image.specific_frame(request).await.map_err(describe)?;
     loop {
         show(frame.texture());
         let Some(delay) = frame.delay() else {

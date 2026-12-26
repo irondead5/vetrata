@@ -93,8 +93,10 @@ make
 sudo make install      # into /usr/local; PREFIX and DESTDIR can be changed
 ```
 
-Running it needs `gstreamer1-plugin-gtk4`, `gstreamer1-plugin-libav` and
-`glycin-loaders`; `ffmpeg` and `ImageMagick` are optional.
+Running it needs `glycin-loaders`, `gstreamer1-plugin-gtk4`, `gstreamer1-plugin-libav`,
+`gstreamer1-plugins-bad-free` and `gstreamer1-plugins-ugly-free`; `ffmpeg` and
+`ImageMagick` are optional. On Fedora, H.264 and HEVC also need
+`libavcodec-freeworld`, from [RPM Fusion](https://rpmfusion.org/Configuration).
 
 The app uses GTK's OpenGL renderer because the Vulkan one crashes on NVIDIA with many
 videos. Set `GSK_RENDERER` to change it.

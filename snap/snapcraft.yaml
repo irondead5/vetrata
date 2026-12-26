@@ -1,0 +1,98 @@
+name: vetrata
+title: Vetrata
+base: core26
+adopt-info: vetrata
+license: GPL-3.0-or-later
+contact: https://github.com/irondead5/vetrata/issues
+issues: https://github.com/irondead5/vetrata/issues
+source-code: https://github.com/irondead5/vetrata
+website: https://github.com/irondead5/vetrata
+icon: data/icons/512x512/io.github.irondead5.Vetrata.png
+summary: See photos and videos all at once
+description: |
+  Vetrata opens many pictures and videos side by side in a single window. Like the
+  panes of a stained-glass window, every file gets its own tile, and all of them play
+  at the same time.
+
+  - Tiles arrange themselves, and you can drag them to fill a full row, a full column
+    or as many columns as you like
+  - Every video has its own volume, mute button and seek bar
+  - Opens HEIC, AVIF, JPEG XL, RAW, PSD and SVG pictures, and MP4, MKV, WebM, MOV and AVI
+    videos, among many others
+  - Zoom, rotate and crop each tile, or enlarge one with a double click
+  - Everything can be done from the keyboard
+
+  To open files from external drives, run:
+  `sudo snap connect vetrata:removable-media`
+
+grade: stable
+confinement: strict
+
+platforms:
+  amd64:
+  arm64:
+
+slots:
+  # The app keeps a single window, and finds it by this name.
+  app-id:
+    interface: dbus
+    bus: session
+    name: io.github.irondead5.Vetrata
+
+apps:
+  vetrata:
+    command: usr/bin/vetrata
+    extensions: [gnome]
+    desktop: usr/share/applications/io.github.irondead5.Vetrata.desktop
+    common-id: io.github.irondead5.Vetrata
+    plugs:
+      - audio-playback
+      - home
+      - removable-media
+    slots:
+      - app-id
+
+parts:
+  vetrata:
+    plugin: nil
+    source: .
+    build-packages:
+      - cargo
+      - gettext
+      - make
+      - pkg-config
+    # GTK, libadwaita, glycin and most of GStreamer come with the gnome extension.
+    stage-packages:
+      - ffmpeg
+      - gstreamer1.0-libav
+      - imagemagick-7.q16
+    override-build: |
+      make
+      make install PREFIX=/usr DESTDIR="$CRAFT_PART_INSTALL"
+      sed -i 's|^Icon=.*|Icon=${SNAP}/meta/gui/icon.png|' \
+        "$CRAFT_PART_INSTALL"/usr/share/applications/*.desktop
+      craftctl set version="$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)"
+    prime:
+      - -usr/lib/*/libLLVM*
+      - -usr/bin/ffplay
+
+  # Only the plugins needed for AV1, TS, VOB, MXF, HEVC (bad), WMV and RealMedia (ugly).
+  # As stage-packages they would bring in some 300 more packages.
+  gst-extra:
+    plugin: nil
+    override-build: |
+      apt-get download gstreamer1.0-plugins-bad gstreamer1.0-plugins-ugly \
+        libgstreamer-plugins-bad1.0-0
+      for deb in *.deb; do dpkg -x "$deb" all; done
+      lib="usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR"
+      mkdir -p "$CRAFT_PART_INSTALL/$lib/gstreamer-1.0"
+      for p in aom mpegtsdemux mpegpsdemux mxf videoparsersbad asf realmedia; do
+        cp "all/$lib/gstreamer-1.0/libgst$p.so" "$CRAFT_PART_INSTALL/$lib/gstreamer-1.0/"
+      done
+      cp -d all/$lib/libgstmpegts-1.0.so.* "$CRAFT_PART_INSTALL/$lib/"
+
+  magick:
+    plugin: dump
+    source: snap/local
+    organize:
+      magick: usr/bin/magick

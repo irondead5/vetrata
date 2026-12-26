@@ -93,8 +93,11 @@ make
 sudo make install      # en /usr/local; PREFIX y DESTDIR se pueden cambiar
 ```
 
-Para ejecutarlo hacen falta `gstreamer1-plugin-gtk4`, `gstreamer1-plugin-libav` y
-`glycin-loaders`; `ffmpeg` e `ImageMagick` son opcionales.
+Para ejecutarlo hacen falta `glycin-loaders`, `gstreamer1-plugin-gtk4`,
+`gstreamer1-plugin-libav`, `gstreamer1-plugins-bad-free` y
+`gstreamer1-plugins-ugly-free`; `ffmpeg` e `ImageMagick` son opcionales. En Fedora,
+H.264 y HEVC necesitan además `libavcodec-freeworld`, de
+[RPM Fusion](https://rpmfusion.org/Configuration).
 
 La aplicación usa el renderizador OpenGL de GTK, porque el de Vulkan se cae en NVIDIA
 con muchos videos. Se puede cambiar con la variable `GSK_RENDERER`.

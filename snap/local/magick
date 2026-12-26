@@ -1,0 +1,11 @@
+#!/bin/sh
+# ImageMagick looks for its files in /usr; inside the snap they are elsewhere.
+for d in "$SNAP"/usr/lib/*/ImageMagick-*/modules-*; do
+    export MAGICK_CODER_MODULE_PATH="$d/coders" MAGICK_CODER_FILTER_PATH="$d/filters"
+done
+for d in "$SNAP"/etc/ImageMagick-7 "$SNAP"/usr/share/ImageMagick-7 \
+    "$SNAP"/usr/lib/*/ImageMagick-*/config-*; do
+    [ -d "$d" ] && MAGICK_CONFIGURE_PATH="${MAGICK_CONFIGURE_PATH:+$MAGICK_CONFIGURE_PATH:}$d"
+done
+export MAGICK_CONFIGURE_PATH
+exec "$SNAP/usr/bin/magick-im7.q16" "$@"

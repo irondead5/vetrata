@@ -104,6 +104,9 @@ mod imp {
             let monocle = self.monocle.get().then(|| self.focused.get()).flatten();
             for (id, r) in self.tree.borrow().layout(self.obj().bounds(), GAP) {
                 let Some(tile) = tiles.get(&id) else { continue };
+                // GTK 4.24 avisa si se coloca un widget sin haberlo medido.
+                tile.measure(gtk::Orientation::Horizontal, -1);
+                tile.measure(gtk::Orientation::Vertical, -1);
                 if let Some(only) = monocle {
                     tile.set_child_visible(id == only);
                     tile.allocate(w, h, -1, None);
